@@ -288,7 +288,7 @@ def run_command(
     Allows to run shell command, control print and exceptions.
     """
     process = subprocess.run(
-        cmd, timeout=timeout, capture_output=True, text=True, check=False, shell=True
+        cmd, timeout=timeout, capture_output=True, text=True, check=False, shell=False
     )
     if stderr_file is not None and process.stderr != "":
         with open(stderr_file, "a") as file:
